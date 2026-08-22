@@ -1,0 +1,133 @@
+schema_version: 1
+catalog: MyZubster Permaculture Visual Assets
+import_date: 2026-08-22
+source: Google Drive
+policy:
+  default_evidence_class: REFERENCE
+  project_activity_proof_requires_separate_provenance: true
+  evidence_classes:
+    EVIDENCE: direct attributable documentation of MyZubster project activity
+    OBSERVATION: real-world observation relevant to MyZubster but not proof of intervention
+    REFERENCE: educational scientific comparative or external-case material
+    CONCEPT: proposed design workflow or future-state visualization
+assets:
+  - file: agricoltura-permacultura.jpg
+    sha256: cdf0d1ddbfc79f470a7a32e4206852e55d536a53868b095701a292bb997c2500
+    sector: [permaculture-design]
+    ecological_role: whole-system agricultural/permaculture reference
+    myzubster_role: reference for garden-node design and ecological planning
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
+
+  - file: giardino-biodiversita-permacultura.jpg
+    sha256: 6ddf4ce759f2fd62444232fc3e48e6aabc836d96d55a510704f914a4af64f99c
+    sector: [permaculture-design, biodiversity]
+    ecological_role: biodiversity-oriented garden reference
+    myzubster_role: reference for diversified garden layouts and habitat-rich nodes
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
+
+  - file: tree-guild-permacultura.jpg
+    sha256: 3843b8c7b0cb491cc9ff63f1b448065ab025160b2591694ae67d6f5c54aa5963
+    sector: [plant-guilds, agroforestry]
+    ecological_role: tree-guild organization around a woody plant
+    myzubster_role: species-association design reference for garden nodes
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
+
+  - file: consociazioni-policolture-guilds.jpg
+    sha256: 9eac45ac2a36b230558235ea0df5ea616beed9bb67623d4841a8081663fb2ead
+    sector: [plant-guilds, polyculture]
+    ecological_role: polyculture and plant-association pattern
+    myzubster_role: reference for companion relationships and multi-species planting logic
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
+
+  - file: consociazioni-policolture-guilds-2.jpg
+    sha256: 9eac45ac2a36b230558235ea0df5ea616beed9bb67623d4841a8081663fb2ead
+    sector: [plant-guilds, polyculture]
+    ecological_role: duplicate source copy
+    myzubster_role: provenance-only duplicate; do not publish twice in canonical asset tree
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: false
+    duplicate_of: consociazioni-policolture-guilds.jpg
+    duplicate_status: byte-identical
+
+  - file: companion-planting-tabella-consociazioni.jpg
+    sha256: 74e130ad8ee9ab259592d4ca1b8d44c3d438be849a28fae417c393302a068985
+    sector: [companion-planting, plant-guilds]
+    ecological_role: tabular or diagrammatic consociation reference
+    myzubster_role: candidate knowledge-base asset for compatibility rules and garden recommendations
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
+
+  - file: suolo-pacciamatura-agricoltura-rigenerativa.jpg
+    sha256: d0510eecd78593747f8472b6a968aecf9844ad8d6fc9271a75da616923261e38
+    sector: [soil-regeneration]
+    ecological_role: mulching and soil-cover regenerative-practice reference
+    myzubster_role: reference for soil protection moisture retention and organic-matter workflows
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
+
+  - file: foglie-biodiversita-suolo.jpg
+    sha256: ef182344d1f8616a73331f4fd975c47e7e9be756de16def71fcaa2ed8ba442c2
+    sector: [soil-regeneration, biodiversity]
+    ecological_role: leaf-litter and soil-biodiversity reference
+    myzubster_role: reference for litter decomposition and soil-habitat observations
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
+
+  - file: calce-bianca-tronchi-alberi.jpg
+    sha256: 851b4739dd9d260f04ecec6a57c93bb68e2a6a25185e6b8ff0682c2b3576a9bb
+    sector: [trees-orchards]
+    ecological_role: whitewashed tree-trunk management-practice reference
+    myzubster_role: external practice reference for tree and orchard-care documentation
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
+
+  - file: calce-bianca-tronchi-alberi-2.jpg
+    sha256: 851b4739dd9d260f04ecec6a57c93bb68e2a6a25185e6b8ff0682c2b3576a9bb
+    sector: [trees-orchards]
+    ecological_role: duplicate source copy
+    myzubster_role: provenance-only duplicate; do not publish twice in canonical asset tree
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: false
+    duplicate_of: calce-bianca-tronchi-alberi.jpg
+    duplicate_status: byte-identical
+
+  - file: maya-forest-garden-biodiversita.jpg
+    sha256: 90b87d2cdf97c830cd1b332b691a13512f4e3f18d0f4c5c7ecc297a48963075c
+    sector: [agroforestry, biodiversity]
+    ecological_role: forest-garden and biodiversity case reference
+    myzubster_role: external pattern reference for stratified vegetation and long-lived polyculture design
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
+
+  - file: sekem-egitto-agricoltura-sostenibile.jpg
+    sha256: 47780daf53c372a84c8527ad3aba6cc37950bbd11e863163f86b281e748fe580
+    sector: [case-studies, regenerative-agriculture]
+    ecological_role: sustainable-agriculture case-study reference
+    myzubster_role: comparative external case; not a MyZubster pilot partnership or endorsement
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
+
+  - file: economia-circolare.jpg
+    sha256: 8a3e61d99a74ce1a545186e2a1e4200018d7fe1fb0f9c62b8d289821f9c0dabc
+    sector: [circular-economy]
+    ecological_role: circular-resource-flow reference
+    myzubster_role: bridge between permaculture resource reuse biomass cycles and circular-economy narratives
+    evidence_class: REFERENCE
+    project_activity_proof: false
+    canonical: true
