@@ -123,3 +123,11 @@ MYZ is currently an internal MyZubster platform ledger unit.
 Any future story in which MYZ is exchanged, governed by multisig or used in Onion Underground is **fictional/future concept material unless independently implemented and verified**.
 
 Visual metadata, comic publication, issue closure or artwork acceptance does not itself imply payment, external settlement, token transfer or on-chain state.
+
+---
+
+## Official project identity
+
+MyZubster is maintained within the [MyZubster-Ecosystem](https://github.com/MyZubster-Ecosystem) organization. Canonical public administrator/maintainer reference: **[Daniel Ioni (@DanielIoni-creator)](https://github.com/DanielIoni-creator)**.
+
+This link is a stable public project-identity reference. By itself, it is not a cryptographic signature or legal identity certification.
