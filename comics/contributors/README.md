@@ -1,19 +1,54 @@
-# MyZubster Comic Contributors
+# MyZubster Contributors — Digital Identity Registry
 
-This directory tracks real public contributor aliases that are allowed to appear as canonical participants in the comic universe.
+This directory documents **voluntary MyZubster Digital Identities** for visual creators and contributors.
 
-## Admission rule
+Each identity links a public GitHub alias to verifiable MyZubster contributions.
 
-A contributor may be listed as a real MyZubster contributor only when a canonical public record supports the claim. If a MYZ reward is mentioned, the reward record must also exist; do not infer payment from GitHub activity alone.
+> **Not KYC, SPID/CIE, a government identity, or a qualified electronic signature.**
+> Never publish private keys, seed phrases, credentials or unnecessary personal data.
+> A public alias is sufficient.
 
-## Contributor card fields
+---
 
-- public alias;
-- contribution type;
-- supporting repository/issue/record;
-- optional verified MYZ reward record;
-- consent/publicity status where applicable;
-- comic character status;
-- first appearance.
+## How to add your identity
 
-Unverified aliases belong in concept art only and must be marked `CONCEPT_ONLY`.
+1. Create a file named `@your-handle.md` in this directory (e.g., `@daniel-ioni.md`).
+2. Use the template below.
+3. Open a PR — maintainers will merge after a quick sanity check.
+
+---
+
+## Identity template
+
+Copy this block into your `@your-handle.md`:
+
+```markdown
+# MyZubster Digital Identity: @your-handle
+
+**GitHub alias:** @your-handle
+
+**Public display name/alias:** <optional — e.g., Daniel Ioni>
+
+**Main contributions:**
+- <link to issue/PR/asset #1>
+- <link to issue/PR/asset #2>
+- …
+
+**Public profile links:** <optional — e.g., Twitter, Mastodon, portfolio>
+
+---
+
+*Identity verification remains separate from bounty approval, reward accounting and any external settlement.*
+```
+
+---
+
+## Example
+
+See [`@example-contributor.md`](@example-contributor.md) (template only — not a real identity).
+
+---
+
+## Canonical invitation
+
+https://github.com/MyZubster-Ecosystem/myzubster/issues/607
