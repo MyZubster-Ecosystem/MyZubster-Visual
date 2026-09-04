@@ -1,0 +1,15 @@
+{
+  "name": "Daniel Ioni x MyZubster Visual Collection",
+  "description": "Pre-mint metadata for a curated collection of MyZubster visual works catalogued with GitHub provenance. No on-chain mint is asserted by this file.",
+  "creator": "Daniel Ioni / MyZubster - rights approval required per item",
+  "provenance": {
+    "catalog": "nft/NFT-MANIFEST.json",
+    "deduplication": "GitHub blob SHA",
+    "source": "MyZubster GitHub repositories"
+  },
+  "categories": ["bots", "characters", "cyberpunk", "comic", "space-station", "photography"],
+  "mint_status": "not_minted",
+  "storage_status": "not_pinned_to_permanent_storage",
+  "network": null,
+  "contract": null
+}
