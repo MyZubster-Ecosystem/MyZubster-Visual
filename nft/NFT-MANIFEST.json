@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "collection": {
+    "name": "Daniel Ioni x MyZubster Visual Collection",
+    "status": "pre-mint-catalog",
+    "description": "Candidate visual artworks catalogued from MyZubster GitHub repositories. This manifest does not assert that any item has been minted on-chain.",
+    "source_policy": "GitHub repository path and blob SHA are retained as provenance references. Identical blob SHAs should be treated as duplicates before minting. Rights/author approval must be confirmed before minting."
+  },
+  "status_values": ["candidate", "approved", "minted", "excluded"],
+  "items": [
+    {"title":"Clowbot","category":"bots","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/bots/clowbot.png","github_blob_sha":"62253f1f79bdeb4f16fb07acc04b3ba75fefb989","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"Crawler Bot","category":"bots","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/bots/crawler-bot.png","github_blob_sha":"70e911a3b47b28d64e449b9cffd2ab44f14de595","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"EVA IONI","category":"bots","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/bots/eva-ioni.png","github_blob_sha":"b011668cf4fbb66bd5028f8ab881d11a32b4e1b2","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"GitHub Bounty Bot","category":"bots","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/bots/github-bounty-bot.png","github_blob_sha":"9659d8ebcf14edce3325ed4e9041661b6cf6ce6c","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"MyZubster AI Bot","category":"bots","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/bots/myzubster-ai-bot.png","github_blob_sha":"7ba47bb41620d7045f06c10adc3938320b96cf2e","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"Space Station AI","category":"space-station","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/bots/space-station-ai.png","github_blob_sha":"0bd186095faf0b2e417b9b8cb5dfc60866988cf8","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"Telegram Bot","category":"bots","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/bots/telegram-bot.png","github_blob_sha":"672947b50197d1fb434487dee0193baaf95a5be4","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"Verifier AI","category":"bots","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/bots/verifier-ai.png","github_blob_sha":"d69d72896f8ebe302f612e9f0433c986790f0a13","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"Nythera Cyberpunk Avatar","category":"characters","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/characters/nythera-cyberpunk-avatar-brand-board.jpg","github_blob_sha":"9b352dde5b2c34d131f40789a0b9bb0a2f649fd3","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"Selya-9 Cyberpunk Avatar","category":"characters","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/characters/selya-9-cyberpunk-avatar-brand-board.jpg","github_blob_sha":"26255f3c66e5d1677576ba6d221c2d50583de686","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"MyZubster Cyberpunk Visual 01 - Manifesto Neon","category":"cyberpunk","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/comic/MyZubster-Cyberpunk-Visual-01-Manifesto-Neon.png","github_blob_sha":"1c74c82ff1075c144bcd028082085d1047dd7b71","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"MyZubster Cyberpunk Visual 02 - Daniel Chronicler","category":"cyberpunk","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/comic/MyZubster-Cyberpunk-Visual-02-Daniel-Chronicler.png","github_blob_sha":"8fc8ff6c30ea052ca9e8f66e1d4d29f81e9fe878","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"MyZubster Cyberpunk Visual 03 - Alliance","category":"cyberpunk","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/comic/MyZubster-Cyberpunk-Visual-03-Alliance.png","github_blob_sha":"20b8cb32d34a6bfb964040749e9a9cbb917bc991","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"MyZubster Cyberpunk Visual 04 - Real Life to Story","category":"cyberpunk","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/comic/MyZubster-Cyberpunk-Visual-04-Real-Life-to-Story.png","github_blob_sha":"8c4da1912b7e209c462087ac114d97e45154b0af","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"MyZubster Bounty 526 - Daniel Combat Concept","category":"comic","repository":"MyZubster-Ecosystem/MyZubster-Visual","path":"assets/comic/MyZubster-Bounty-526-Daniel-Combat-Concept.png","github_blob_sha":"0c85e425a60623c9c425872091a94a2747bfb456","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"},
+    {"title":"MyZubster Monero Bounty Comic","category":"comic","repository":"MyZubster-Ecosystem/MyZubster-Photos","path":"04 Comic Visuals & Covers/myzubster-monero-bounty-comic.png","github_blob_sha":"e840c5326c5a2b7986e430ba69e5b0a6f550f5ea","creator":"Daniel Ioni / MyZubster - rights to verify","status":"candidate"}
+  ]
+}
