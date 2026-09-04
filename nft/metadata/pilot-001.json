@@ -1,0 +1,20 @@
+{
+  "name": "MyZubster Cyberpunk Visual 01 - Manifesto Neon",
+  "description": "Pilot NFT metadata for the Daniel Ioni x MyZubster Visual Collection. GitHub provenance is recorded before mint. This file does not assert an on-chain mint.",
+  "image": "ipfs://PENDING_IMAGE_CID",
+  "external_url": "https://myzubster.com",
+  "attributes": [
+    {"trait_type":"Collection","value":"Daniel Ioni x MyZubster Visual Collection"},
+    {"trait_type":"Category","value":"Cyberpunk"},
+    {"trait_type":"Edition","value":"Pilot 001"},
+    {"trait_type":"Source Repository","value":"MyZubster-Ecosystem/MyZubster-Visual"},
+    {"trait_type":"GitHub Blob SHA","value":"1c74c82ff1075c144bcd028082085d1047dd7b71"},
+    {"trait_type":"Network","value":"Base"}
+  ],
+  "provenance": {
+    "repository": "MyZubster-Ecosystem/MyZubster-Visual",
+    "path": "assets/comic/MyZubster-Cyberpunk-Visual-01-Manifesto-Neon.png",
+    "github_blob_sha": "1c74c82ff1075c144bcd028082085d1047dd7b71"
+  },
+  "mint_status": "not_minted"
+}
