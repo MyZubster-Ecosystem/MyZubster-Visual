@@ -56,6 +56,20 @@ VERIFIED → REWARD_RECORDED
 
 Every creator builds their own identity, world and story. The shared MyZubster universe grows from many real people discovering the real world.
 
+### 🧪 Participant pilot in public — Nicola / N4K48
+
+The Nicola / N4K48 pilot now has a public interactive deployment where the visual story is connected to working software and inspectable data.
+
+<p align="center">
+  <a href="https://myzubster-mvp.onrender.com/"><strong>🌐 Open Live N4K48 Pilot</strong></a>
+  ·
+  <a href="https://myzubster-mvp.onrender.com/api/comics"><strong>🎨 Explore Nicola Comics API</strong></a>
+</p>
+
+The pilot exposes the Nico Comics experience together with experimental asset/provenance, ledger, balance and revenue views. This gives the visual repository a direct link to a real participant implementation rather than only concept artwork.
+
+> **Verification boundary:** `NFT_CANDIDATE` means candidate for review, not an on-chain mint. No NFT is treated as minted without verifiable contract address, token ID and transaction hash.
+
 - [Cyberpunk Discovery Series rules](docs/CYBERPUNK-COMIC-BOUNTY.md)
 - [Visual bounty rules](BOUNTIES.md)
 - [Community bounty entry issue #1](https://github.com/MyZubster-Ecosystem/MyZubster-Visual/issues/1)
