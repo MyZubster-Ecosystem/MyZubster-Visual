@@ -61,12 +61,24 @@ Every creator builds their own identity, world and story. The shared MyZubster u
 The Nicola / N4K48 pilot now has a public interactive deployment where the visual story is connected to working software and inspectable data.
 
 <p align="center">
+  <a href="visuals/knowledge-pilots/MyZubster-H4X0R-N4K48-Neon-Plaza-Cyberpunk.png">
+    <img src="visuals/knowledge-pilots/MyZubster-H4X0R-N4K48-Neon-Plaza-Cyberpunk.png" alt="H4X0R and N4K48 in Neon Plaza — MyZubster pilot visual" width="760">
+  </a>
+</p>
+
+<p align="center">
+  <strong>H4X0R × N4K48 · NEON PLAZA · KNOWLEDGE EVIDENCE · MYZUBSTER</strong>
+</p>
+
+<p align="center">
   <a href="https://myzubster-mvp.onrender.com/"><strong>🌐 Open Live N4K48 Pilot</strong></a>
   ·
   <a href="https://myzubster-mvp.onrender.com/api/comics"><strong>🎨 Explore Nicola Comics API</strong></a>
+  ·
+  <a href="https://www.myzubster.com/knowledge-anchor-n4k48"><strong>🔗 Verify Knowledge Anchor</strong></a>
 </p>
 
-The pilot exposes the Nico Comics experience together with experimental asset/provenance, ledger, balance and revenue views. This gives the visual repository a direct link to a real participant implementation rather than only concept artwork.
+The pilot exposes the Nico Comics experience together with experimental asset/provenance, ledger, balance and revenue views. The H4X0R × N4K48 Neon Plaza visual is now linked to the confirmed knowledge-transfer evidence chain: canonical SHA-256 commitment, Base Sepolia block `47000958`, transaction `0xff3c1082…7bc31`, and independent verifier result `MATCH`. This gives the visual repository a direct link to a real participant implementation rather than only concept artwork.
 
 > **Verification boundary:** `NFT_CANDIDATE` means candidate for review, not an on-chain mint. No NFT is treated as minted without verifiable contract address, token ID and transaction hash.
 
