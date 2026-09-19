@@ -82,6 +82,8 @@ The pilot exposes the Nico Comics experience together with experimental asset/pr
 
 > **Verification boundary:** `NFT_CANDIDATE` means candidate for review, not an on-chain mint. No NFT is treated as minted without verifiable contract address, token ID and transaction hash.
 
+- [DEV article draft — Verifiable knowledge transfer on Base Sepolia](devto/n4k48-knowledge-transfer-base-sepolia.md)
+- [Coder Legion article draft — Verifiable evidence architecture](coderlegion/n4k48-verifiable-knowledge-base-sepolia.md)
 - [Cyberpunk Discovery Series rules](docs/CYBERPUNK-COMIC-BOUNTY.md)
 - [Visual bounty rules](BOUNTIES.md)
 - [Community bounty entry issue #1](https://github.com/MyZubster-Ecosystem/MyZubster-Visual/issues/1)
