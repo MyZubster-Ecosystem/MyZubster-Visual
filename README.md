@@ -88,6 +88,18 @@ The pilot exposes the Nico Comics experience together with experimental asset/pr
 - [Visual bounty rules](BOUNTIES.md)
 - [Community bounty entry issue #1](https://github.com/MyZubster-Ecosystem/MyZubster-Visual/issues/1)
 
+## Contributor network
+
+MyZubster Visual links visual identity and provenance to the wider contributor/Knowledge graph. A visual or contributor profile is evidence of documented participation only; it does not by itself prove professional credentials, payment, rights clearance or an NFT mint.
+
+| Contributor | Public project / evidence | Knowledge / visual connection | Status |
+|---|---|---|---|
+| **Nicola / N4K48** | [Independent pilot](https://github.com/nicolaususnicola-lgtm/myzubster-mvp) · [N4K48 Knowledge Anchor](https://www.myzubster.com/knowledge-anchor-n4k48) | Comics, provenance, Node Bridge and reproducible pilot evidence | **Pilot reference · evidence-rich** |
+| **khongten124** | [PR #1451](https://github.com/MyZubster-Ecosystem/myzubster/pull/1451) · [public contributor profile](https://github.com/khongten124/myzubster/blob/feat/open-period-care-research-1450/docs/contributions/khongten124-medical-research-profile.md) | Research documentation, evidence organization and Knowledge Card workflow | **APPROVED_BY_CONTRIBUTOR + EVIDENCE_VERIFIED** |
+| **hoicailon94** | [Issue #1463](https://github.com/MyZubster-Ecosystem/myzubster/issues/1463) · [workflow #1474](https://github.com/MyZubster-Ecosystem/myzubster/issues/1474) | NFT revenue-split modeling and auditable distribution logic | **IN VERIFICATION** |
+
+See the [main MyZubster contributor network](https://github.com/MyZubster-Ecosystem/myzubster#github-community-network) for the canonical current status.
+
 ## Canonical characters
 
 The canonical MyZubster virtual roster now spans the project narrative from **LIFE 2026 environmental exploration to GitHub contributor workflows** and the future Onion Underground governance layer.
